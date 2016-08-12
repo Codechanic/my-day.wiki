@@ -1,0 +1,1 @@
+In this view you can select a psalm for praying
