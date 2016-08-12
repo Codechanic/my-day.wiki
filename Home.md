@@ -4,4 +4,5 @@
 * Praise Calendar
 * Praise Alarms
 * Praise Sync
-* Daily Studies
+* Daily Studies  
+* My Psalm
